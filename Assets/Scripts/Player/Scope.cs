@@ -10,15 +10,11 @@ public class Scope : MonoBehaviour {
     public Transform player;     
     public float zoomFov = 20f;      
 
-    private float normalFov;
     private bool isOn = false;
-    private Renderer[] playerRenderers;
 
     public GameObject scopeCam;
 
     private void Start() {
-        normalFov = cam.Lens.FieldOfView;
-        playerRenderers = player.GetComponentsInChildren<Renderer>();
         Apply(false);
     }
 
@@ -33,10 +29,3 @@ public class Scope : MonoBehaviour {
         scopeCam.SetActive(on);
     }
 }
-
-/*
-
-FOV : 시야를 의미
-
-"
-*/
