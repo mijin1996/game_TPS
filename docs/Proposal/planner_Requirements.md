@@ -1,26 +1,15 @@
 # 요구사항 · 로드맵 — game-TPS
 
-> 문서 세트: [목차](common_Index.md) · 기획: [컨셉](planner_Concept.md) · [시스템-전투](planner_System_Weapon.md) · [시스템-게임 흐름](planner_System_GameFlow.md) · [전투·개체](planner_Combat_Entity.md) · [레벨 디자인](designer_LevelDesign.md) · [밸런스](planner_Balance.md) · 사업·운영: [사업 검토](owner_Business.md) · **요구사항·로드맵** · [Business Model](planner_Monetization.md) · [서버·데이터](developer_Server_Data.md) · [리소스](designer_Resources.md) · [로그·지표](planner_Analytics.md) · [QA·출시](tester_Release.md) · [라이브 운영](operator_LiveOps.md) · [사업화·법무](owner_Legal.md) · [needFix](common_needFix.md)
 
-> **문서 정보**
 
-| 문서 번호 | 버전 | 상태 | 책임자 | 협업 | 최종 수정 | 관련 문서 |
-|---|---|---|---|---|---|---|
-| `D02-REQ` | v1.1 | `Draft` | 기획자 | 클라이언트 개발자 (공수 산정) | 2026-11-23 | [needFix](common_needFix.md) |
-
-**변경 이력**
-
-| 버전 | 날짜 | 변경 내용 | 사유 | 결정자 | 영향 범위 |
-|---|---|---|---|---|---|
-
----
+`D02-REQ` · v1.1 · `Draft` · 기획자
 
 ## 1. 목적
-**무엇을 · 언제까지 · 어떤 기준으로 완료**할지 정하는 문서임. 일정과 범위를 자를 때의 기준임.
+요구사항의 우선순위·일정·완료 기준을 정의합니다. 일정과 범위를 자를 때의 기준입니다.
 - 우선순위: `Must`(없으면 출시 불가) · `Should`(중요하지만 미룰 수 있음) · `Could`(여유 있으면) · `Won't`(이번엔 안 함)
 - 마일스톤: **알파**(루프 완결) → **베타**(콘텐츠 · 수익화 연결) → **출시**
-- 상태: `완료` · `진행` · `대기`. 완료 기준을 통과해야 `완료`임.
-- 공수는 1인 개발 기준 추정임.
+- 상태: `완료` · `진행` · `대기`. 완료 기준을 통과해야 `완료`로 표시합니다.
+- 공수는 1인 개발 기준 추정입니다.
 - 담당은 구현 책임 직무 1개 기준 초안 배정이며 기획자 검토 · 확정 필요 → [N-02](common_needFix.md#9-문서-표준화-점검) 실제 소요일 기준 지속 갱신 필요.
 
 ## 2. 이미 구현된 것 (출발점)

@@ -1,25 +1,14 @@
 # 서버 · 데이터 연동 — game-TPS
 
-> 문서 세트: [목차](common_Index.md) · 기획: [컨셉](planner_Concept.md) · [시스템-전투](planner_System_Weapon.md) · [시스템-게임 흐름](planner_System_GameFlow.md) · [전투·개체](planner_Combat_Entity.md) · [레벨 디자인](designer_LevelDesign.md) · [밸런스](planner_Balance.md) · 사업·운영: [사업 검토](owner_Business.md) · [요구사항·로드맵](planner_Requirements.md) · [Business Model](planner_Monetization.md) · **서버·데이터** · [리소스](designer_Resources.md) · [로그·지표](planner_Analytics.md) · [QA·출시](tester_Release.md) · [라이브 운영](operator_LiveOps.md) · [사업화·법무](owner_Legal.md) · [needFix](common_needFix.md)
 
-> **문서 정보**
 
-| 문서 번호 | 버전 | 상태 | 책임자 | 협업 | 최종 수정 | 관련 문서 |
-|---|---|---|---|---|---|---|
-| `D08-SERVER` | v1.1 | `Draft` | 서버 개발자 | 클라이언트 개발자 | 2026-11-23 | [시스템-게임 흐름](planner_System_GameFlow.md) · [Business Model](planner_Monetization.md) |
-
-**변경 이력**
-
-| 버전 | 날짜 | 변경 내용 | 사유 | 결정자 | 영향 범위 |
-|---|---|---|---|---|---|
-
----
+`D08-SERVER` · v1.1 · `Draft` · 서버 개발자
 
 ## 1. 목적
-**어떤 데이터를 어디에 저장하고, 무엇을 서버가 판정할지** 정하는 문서임. 치팅과 데이터 유실을 막는 기준임.
+데이터 저장 위치와 서버 검증 범위를 정의합니다. 치팅과 데이터 유실을 막는 기준입니다.
 
 ## 2. 지금 저장하는 것 (코드 기준)
-서버는 없고, 기기(`PlayerPrefs`)에 **설정만** 저장함.
+서버는 없고, 기기(`PlayerPrefs`)에 **설정만** 저장합니다.
 
 | 키 | 타입 | 저장하는 곳 | 내용 |
 |---|---|---|---|
@@ -34,11 +23,11 @@
 |---|---|---|---|
 | 설정 (음량 · 소리) | 기기 | 기기 | 조작돼도 문제 없음 |
 | 최고 점수 · 최고 웨이브 | 기기 | 기기 (랭킹을 만들면 서버) | 개인 기록(타 사용자 비공개)은 기기 저장으로 충분 |
-| 코인 · 업그레이드 단계 | 기기 | **서버** | 기기 저장은 메모리 · 파일 조작으로 바뀔 수 있음. 결제로 사는 재화와 섞이면 막아야 함 |
+| 코인 · 업그레이드 단계 | 기기 | **서버** | 기기 저장은 메모리 · 파일 조작으로 바뀔 수 있습니다. 결제로 사는 재화와 섞이면 막아야 함 |
 | 광고 제거 구매 여부 | 스토어 구매 기록 조회 | 스토어 + 서버 | 재설치 · 기기 변경 시 복원 |
 | 판 결과 (점수 · 코인 획득) | 기기 | **서버 검증** | 판 시간 · 처치 수가 비정상이면 보상 거부 |
 
-> **원칙:** 유료 재화 · 결제가 들어가는 순간부터 서버가 필요함. 1인 개발이면 직접 서버 대신 **BaaS**(Firebase · PlayFab · Unity Gaming Services 등)도 선택지임 → 무엇을 쓸지 [F-06](common_needFix.md#8-정할-것)
+> **원칙:** 유료 재화 · 결제가 들어가는 순간부터 서버가 필요합니다. 1인 개발이면 직접 서버 대신 **BaaS**(Firebase · PlayFab · Unity Gaming Services 등)도 선택지임 → 무엇을 쓸지 [F-06](common_needFix.md#8-정할-것)
 
 **[흐름도] 판 끝 코인 지급 (서버 도입 후, 제안)**
 ```mermaid

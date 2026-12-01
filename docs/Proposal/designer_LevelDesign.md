@@ -1,20 +1,9 @@
 # 레벨 디자인 — Play 씬 · 10웨이브
 
-> 문서 세트: [목차](common_Index.md) · 기획: [컨셉](planner_Concept.md) · [시스템-전투](planner_System_Weapon.md) · [시스템-게임 흐름](planner_System_GameFlow.md) · [전투·개체](planner_Combat_Entity.md) · **레벨 디자인** · [밸런스](planner_Balance.md) · 사업·운영: [사업 검토](owner_Business.md) · [요구사항·로드맵](planner_Requirements.md) · [Business Model](planner_Monetization.md) · [서버·데이터](developer_Server_Data.md) · [리소스](designer_Resources.md) · [로그·지표](planner_Analytics.md) · [QA·출시](tester_Release.md) · [라이브 운영](operator_LiveOps.md) · [사업화·법무](owner_Legal.md) · [needFix](common_needFix.md)
 > 데이터: [`Balance/wave.json`](planner_Balance/wave.json)
 
-> **문서 정보**
 
-| 문서 번호 | 버전 | 상태 | 책임자 | 협업 | 최종 수정 | 관련 문서 |
-|---|---|---|---|---|---|---|
-| `D05-LEVEL` | v1.1 | `Review` | 레벨 디자이너 | 밸런스 기획자 | 2026-11-23 | [밸런스](planner_Balance.md) |
-
-**변경 이력**
-
-| 버전 | 날짜 | 변경 내용 | 사유 | 결정자 | 영향 범위 |
-|---|---|---|---|---|---|
-
----
+`D05-LEVEL` · v1.1 · `Review` · 레벨 디자이너
 
 ## 1. 씬 구성
 | 항목 | 내용 | 근거 |
@@ -25,7 +14,7 @@
 | 목표 | 10웨이브 버티기 (클리어 화면은 없음) | `GoblinSpawn.maxWave` |
 
 ## 2. 스폰 지점
-`[Spawners]` 기준 로컬 위치 — 세 지점이 같은 줄(z 같음) 위에 있음.
+`[Spawners]` 기준 로컬 위치 — 세 지점이 같은 줄(z 같음) 위에 있습니다.
 
 ```
 x:   -19.66                  0          7.39
@@ -65,7 +54,7 @@ z -1.1   x -22.4 ~ 10.1  (오른쪽 = +x, 위 = +z)
 | 2 | 고블린 스폰 2 | `SpawnPoint2` | 7.4, 10.7 |
 | 3 | 고블린 스폰 3 | `SpawnPoint3` | -19.7, 10.7 |
 
-세 스폰 지점은 플레이어 앞쪽(+z) 10.7m 줄에 있음. 아이템은 플레이어 주변 반경 5m 안에 생김 (시스템-전투 §4-4). 엄폐물 · 건물 배치는 씬 캡처가 필요함 ([S-19](common_needFix.md)).
+세 스폰 지점은 플레이어 앞쪽(+z) 10.7m 줄에 있습니다. 아이템은 플레이어 주변 반경 5m 안에 생김 (시스템-전투 §4-4). 엄폐물 · 건물 배치는 씬 캡처가 필요함 ([S-19](common_needFix.md)).
 
 ## 3. 스폰 테이블 (`wave.json`)
 | 규칙 | 값 |
@@ -108,4 +97,3 @@ pie title 아이템 종류 확률
   "수류탄 팩" : 25
   "코인" : 25
 ```
-

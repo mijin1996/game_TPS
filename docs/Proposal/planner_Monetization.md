@@ -1,23 +1,12 @@
 # Business Model — game-TPS
 
-> 문서 세트: [목차](common_Index.md) · 기획: [컨셉](planner_Concept.md) · [시스템-전투](planner_System_Weapon.md) · [시스템-게임 흐름](planner_System_GameFlow.md) · [전투·개체](planner_Combat_Entity.md) · [레벨 디자인](designer_LevelDesign.md) · [밸런스](planner_Balance.md) · 사업·운영: [사업 검토](owner_Business.md) · [요구사항·로드맵](planner_Requirements.md) · **Business Model** · [서버·데이터](developer_Server_Data.md) · [리소스](designer_Resources.md) · [로그·지표](planner_Analytics.md) · [QA·출시](tester_Release.md) · [라이브 운영](operator_LiveOps.md) · [사업화·법무](owner_Legal.md) · [needFix](common_needFix.md)
 
-> **문서 정보**
 
-| 문서 번호 | 버전 | 상태 | 책임자 | 협업 | 최종 수정 | 관련 문서 |
-|---|---|---|---|---|---|---|
-| `D07-BM` | v1.1 | `Draft` | 기획자 | 대표 (승인) | 2026-11-23 | [밸런스](planner_Balance.md) · [서버·데이터](developer_Server_Data.md) |
-
-**변경 이력**
-
-| 버전 | 날짜 | 변경 내용 | 사유 | 결정자 | 영향 범위 |
-|---|---|---|---|---|---|
-
----
+`D07-BM` · v1.1 · `Draft` · 기획자
 
 ## 1. 목적
-**어떻게 돈을 벌고, 게임 안 재화가 어떻게 돌지** 정하는 문서임. 상점 · 광고 · 결제 구현의 기준임.
-> 지금 구현: **수익화 없음.** 코인은 줍는 순간 점수 +200만 주고 사라짐 ([밸런스](planner_Balance.md) §3). 아래는 모두 제안(`Draft`)임.
+수익 모델과 게임 재화 운영 기준을 정의합니다. 상점 · 광고 · 결제 구현의 기준입니다.
+> 수익화 기능은 현재 미구현 상태입니다. 코인은 줍는 순간 점수 +200만 주고 사라짐 ([밸런스](planner_Balance.md) §3). 아래는 모두 제안(`Draft`)임.
 
 ## 2. Business Model 구조와 선택 이유
 | 항목 | 결정 (제안) | 이유 |
@@ -84,7 +73,7 @@ flowchart LR
 | `PRD_STARTER_001` | 스타터 팩 | ₩1,200 | 1,000코인 + 첫 업그레이드 1단계 즉시 | 1회 | 첫 게임오버 3번째 이후 1회 팝업, 같은 날 재노출 금지 |
 | `PRD_COIN_001` | 코인 묶음 | ₩2,500 | 2,500코인 | 없음 | 상점 |
 
-> 상품 ID는 스토어 콘솔(Google Play Console · App Store Connect)에 **같은 이름**으로 등록함. 한 번 정하면 바꾸지 않음.
+> 상품 ID는 스토어 콘솔(Google Play Console · App Store Connect)에 **같은 이름**으로 등록합니다. 한 번 정하면 바꾸지 않음.
 
 ## 5. 광고 지면
 | 지면 ID | 종류 | 위치 | 보상 | 하루 최대 | 규칙 |
@@ -117,7 +106,7 @@ flowchart LR
 ## 8. 법 · 플랫폼 확인
 | 항목 | 이 게임 | 상태 |
 |---|---|---|
-| 확률형 아이템 확률 공개 | 가챠 · 랜덤 박스가 없으면 해당 없음. 넣게 되면 공개 의무 | 해당 없음 (현재 계획) |
+| 확률형 아이템 확률 공개 | 가챠 · 랜덤 박스가 없으면 해당 없습니다. 넣게 되면 공개 의무 | 해당 없음 (현재 계획) |
 | 스토어 수수료 | 실수령액 기준으로 계산 (§7) | 확인 필요 |
 | 청약철회 표시 | 코인 · 즉시 지급 상품은 구매 화면에 청약철회 제한을 미리 알림 | 구현 전 |
 | 미성년자 결제 | 법정대리인 동의 없는 결제 취소 요청 시 처리 절차 ([라이브 운영](operator_LiveOps.md)) | 구현 전 |

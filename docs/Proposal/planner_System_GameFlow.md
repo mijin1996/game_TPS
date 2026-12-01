@@ -1,20 +1,9 @@
 # 시스템 — 게임 흐름 (씬 · 웨이브 · 게임오버 · 설정)
 
-> 문서 세트: [목차](common_Index.md) · 기획: [컨셉](planner_Concept.md) · [시스템-전투](planner_System_Weapon.md) · **시스템-게임 흐름** · [전투·개체](planner_Combat_Entity.md) · [레벨 디자인](designer_LevelDesign.md) · [밸런스](planner_Balance.md) · 사업·운영: [사업 검토](owner_Business.md) · [요구사항·로드맵](planner_Requirements.md) · [Business Model](planner_Monetization.md) · [서버·데이터](developer_Server_Data.md) · [리소스](designer_Resources.md) · [로그·지표](planner_Analytics.md) · [QA·출시](tester_Release.md) · [라이브 운영](operator_LiveOps.md) · [사업화·법무](owner_Legal.md) · [needFix](common_needFix.md)
 > 관련 코드: `GM.cs` · `GoblinSpawn.cs` · `UIM.cs` · `SM.cs` · `SceneChange.cs` · `SettingsMenu.cs` · `SettingsData.cs`
 
-> **문서 정보**
 
-| 문서 번호 | 버전 | 상태 | 책임자 | 협업 | 최종 수정 | 관련 문서 |
-|---|---|---|---|---|---|---|
-| `D03-FLOW` | v1.1 | `Review` | 기획자 | 클라이언트 개발자 | 2026-11-23 | [레벨 디자인](designer_LevelDesign.md) · [서버·데이터](developer_Server_Data.md) |
-
-**변경 이력**
-
-| 버전 | 날짜 | 변경 내용 | 사유 | 결정자 | 영향 범위 |
-|---|---|---|---|---|---|
-
----
+`D03-FLOW` · v1.1 · `Review` · 기획자
 
 ## 0. 한눈에 보는 시스템 구조
 
@@ -197,7 +186,7 @@ flowchart TD
 now : [ W1 ......... ][ W2 ............ ][ W3 ...      (웨이브 사이 대기 없음)
 ```
 
-> 세부 조건(코드 기준)은 [부록 A-1](#a-1-웨이브-로직-goblinspawn)에 있음.
+> 세부 조건(코드 기준)은 [부록 A-1](#a-1-웨이브-로직-goblinspawn)에 있습니다.
 
 ## 4. 게임오버 로직
 
@@ -229,7 +218,7 @@ flowchart TD
   classDef endc fill:#6B7280,color:#fff,stroke:#6B7280
 ```
 
-> 세부 조건(코드 기준)은 [부록 A-2](#a-2-게임오버-로직)에 있음.
+> 세부 조건(코드 기준)은 [부록 A-2](#a-2-게임오버-로직)에 있습니다.
 
 ## 5. 설정 · 일시정지 로직
 
@@ -261,7 +250,7 @@ flowchart TD
 
 요소: X(닫기) · 음량 슬라이더 + "70%" 글자 · 소리 버튼(아이콘 on/off) · 나가기 버튼
 
-> 세부 조건(코드 기준)은 [부록 A-3](#a-3-설정--일시정지-로직)에 있음.
+> 세부 조건(코드 기준)은 [부록 A-3](#a-3-설정--일시정지-로직)에 있습니다.
 
 ## 6. 씬 이동 로직 (`SceneChange`)
 
@@ -289,10 +278,10 @@ flowchart TD
   classDef endc fill:#6B7280,color:#fff,stroke:#6B7280
 ```
 
-> 세부 조건(코드 기준)은 [부록 A-4](#a-4-씬-이동-로직-scenechange)에 있음.
+> 세부 조건(코드 기준)은 [부록 A-4](#a-4-씬-이동-로직-scenechange)에 있습니다.
 
 ## 7. 이벤트 연결표
-그림은 맨 위 **[구성도] 이벤트 연결** 참고. 아래는 같은 내용을 정확한 이름으로 정리한 표임.
+그림은 맨 위 **[구성도] 이벤트 연결** 참고. 아래는 같은 내용을 정확한 이름으로 정리한 표입니다.
 
 | 이벤트 | 보내는 쪽 | 받는 쪽 |
 |---|---|---|
@@ -369,7 +358,7 @@ flowchart TB
 ---
 
 ## 부록 A. 세부 조건 (코드 기준)
-본문 흐름도의 조건을 코드 그대로 적은 개발 참고용임. 기획 내용은 본문에 있음.
+본문 흐름도의 조건을 코드 그대로 적은 개발 참고용임. 기획 내용은 본문에 있습니다.
 
 ### A-1. 웨이브 로직 (`GoblinSpawn`)
 ```
@@ -424,7 +413,7 @@ Start / Restart / Home 버튼
 ```
 
 ## 부록 B. 코드 구조 (상속 · 인터페이스 · 이벤트 · 호출)
-개발자와 구조를 맞출 때 보는 참고 자료임. 게임 규칙은 본문 §0 ~ §8에 있음.
+개발자와 구조를 맞출 때 보는 참고 자료임. 게임 규칙은 본문 §0 ~ §8에 있습니다.
 
 `Assets/Scripts`의 스크립트 34개(클래스 29 · 인터페이스 4 · static 1)가 어떻게 이어지는지 코드 기준으로 그렸음. 외부 에셋(조이스틱 · UI 팩)은 빼고 이 프로젝트 코드만 담았음.
 
